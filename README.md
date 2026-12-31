@@ -69,10 +69,10 @@ registered against your access key. No server or backend code to run. Their free
 
 The key is live and set in both `index.html` and `contact.html`.
 
-**Where enquiries land is controlled in the Web3Forms dashboard, not in this code.** The account
-is registered to `beastonabun@gmail.com`, with the form's recipient overridden to
-`zendacom.inc@outlook.com`. To change the destination, edit the recipient on the form's settings
-page — do not look for it in the HTML.
+**Where enquiries land is controlled in the Web3Forms dashboard, not in this code.** The
+form's recipient is set there to `zendacom.inc@outlook.com`, which is not necessarily the
+address the Web3Forms account is registered under — check the dashboard, not this file. To
+change the destination, edit the recipient on the form's settings page.
 
 To issue a replacement key: create a form at [web3forms.com](https://web3forms.com) (the address
 must be verified by email, and signing up agrees to their terms and marketing contact), then
